@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Living ASCII Portrait</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="wallpaper" aria-label="Living ASCII portrait"></canvas>
+
+    <p class="status" id="status" hidden>This page is waiting for portrait.jpg.</p>
+
+    <div class="bar" id="bar" hidden>
+      <label>Density <input id="density" type="range" min="4" max="14" value="6" /></label>
+      <label>Contrast <input id="contrast" type="range" min="3" max="4" step="0.1" value="1" /></label>
+      <button type="button" id="color" class="is-on">Color</button>
+      <button type="button" id="invert">Invert</button>
+      <button type="button" id="replay">Replay</button>
+    </div>
+
+    <script src="wallpaper.js"></script>
+  </body>
+</html>
